@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1164,
+  "structure": "umbrella",
+  "slug": "kitchenrenovationnorthbrisbane-157",
+  "project": "kitchen-renovations-north-brisbane-warranty-1a3f5350e385f600a14",
+  "parent_t1_ref": "kitchenrenovationnorthbrisbane-015",
+  "node_role": "buffer",
+  "money_target": "kitchenrenovationnorthbrisbane.com.au",
+  "primary_kw": "kitchen renovations north brisbane warranty",
+  "intended_url": "https://sitesau.github.io/kitchenrenovationnorthbrisbane-157/",
+  "tier": "T2",
+  "writeback_nonce": "0c7b01b0f904497f",
+  "links": [
+    {
+      "target_url": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-kitchenrenovationnorthbrisbane-015/",
+      "anchor": "https://aumedia.neocities.org/kitchen-renovations-north-brisbane-kitchenrenovationnorthbrisbane-015/",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "url"
+    }
+  ]
+}
